@@ -1,4 +1,6 @@
 # Worthune SDKs
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-capsterasupport-worthune-sdk-91b83b58/badge.svg)](https://www.tensorblock.co/mcp/servers/github-capsterasupport-worthune-sdk-91b83b58)
+
 
 Official SDKs for the [Worthune Model API](https://worthune.com/docs) —
 **verified financial calculation models you can cite, audit, and trust**,
